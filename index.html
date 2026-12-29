@@ -1,1 +1,303 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#10070a">
+    <meta name="description" content="Uma surpresa especial para Bel. Nosso primeiro Ano Novo juntos.">
+
+    <title>Para Bel ❤️ | Nosso 2027</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FUNDO ANIMADO -->
+    <canvas id="particles"></canvas>
+    <canvas id="fireworks"></canvas>
+
+    <!-- MÚSICA -->
+    <audio id="music" loop preload="none">
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" class="music-button" aria-label="Tocar música">
+        ♫ <span id="musicText">Nossa música</span>
+    </button>
+
+    <!-- ABERTURA -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="small-label">UMA SURPRESA FEITA COM AMOR</span>
+
+                <div class="heart">♥</div>
+
+                <p class="hero-subtitle">Para a minha pessoa favorita...</p>
+
+                <h1>
+                    Minha querida
+                    <span>Bel.</span>
+                </h1>
+
+                <div class="gold-line"></div>
+
+                <p class="hero-description">
+                    Antes que um novo ano comece,
+                    quero te lembrar de uma coisa...
+                </p>
+
+                <button class="main-button" id="openButton">
+                    Descubra sua surpresa
+                    <span>♡</span>
+                </button>
+
+                <p class="scroll-hint">UMA PEQUENA HISTÓRIA NOS ESPERA</p>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>HUGO & BEL</span>
+                <span>2026 — ∞</span>
+            </div>
+
+        </section>
+
+        <!-- CONTEÚDO -->
+        <div id="experience" class="experience hidden">
+
+            <!-- CONTAGEM -->
+            <section class="countdown-section">
+
+                <span class="small-label">UM NOVO CAPÍTULO COMEÇA</span>
+
+                <h2>Contando os momentos até...</h2>
+
+                <h3 class="year">2027</h3>
+
+                <p class="countdown-message">
+                    Que o próximo ano seja ainda mais bonito
+                    porque teremos um ao outro.
+                </p>
+
+                <div class="countdown" id="countdown">
+
+                    <div class="time-box">
+                        <strong id="days">00</strong>
+                        <span>DIAS</span>
+                    </div>
+
+                    <div class="time-box">
+                        <strong id="hours">00</strong>
+                        <span>HORAS</span>
+                    </div>
+
+                    <div class="time-box">
+                        <strong id="minutes">00</strong>
+                        <span>MINUTOS</span>
+                    </div>
+
+                    <div class="time-box">
+                        <strong id="seconds">00</strong>
+                        <span>SEGUNDOS</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CARTA -->
+            <section class="letter-section" id="carta">
+
+                <div class="section-heading">
+                    <span class="small-label">DE MIM PARA VOCÊ</span>
+                    <h2>Uma carta para <i>Bel.</i></h2>
+                    <div class="gold-line"></div>
+                </div>
+
+                <article class="letter-card">
+
+                    <div class="letter-decoration">♡</div>
+
+                    <p class="letter-greeting">
+                        Minha Bel,
+                    </p>
+
+                    <p>
+                        Estamos chegando ao final de mais um ano,
+                        e eu não poderia deixar esse momento passar
+                        sem escrever algumas palavras para você.
+                    </p>
+
+                    <p>
+                        2026 me trouxe muitas experiências,
+                        mas uma das mais especiais foi ter você
+                        entrando na minha história.
+                    </p>
+
+                    <p>
+                        Talvez você nem imagine o quanto pequenos
+                        momentos ao seu lado conseguem transformar
+                        um dia comum em algo inesquecível.
+                    </p>
+
+                    <p>
+                        Quero guardar cada sorriso, cada conversa,
+                        cada abraço e todos aqueles momentos que
+                        só nós dois sabemos o quanto significam.
+                    </p>
+
+                    <p>
+                        Não sei exatamente o que 2027 vai preparar
+                        para nós, mas sei que quero viver cada
+                        capítulo com você.
+                    </p>
+
+                    <p>
+                        Quero continuar conhecendo você, aprendendo
+                        sobre você, cuidando de você e construindo
+                        lembranças que um dia vamos recordar
+                        sorrindo.
+                    </p>
+
+                    <p>
+                        Obrigado por fazer parte da minha vida,
+                        Bel. Que nunca nos faltem motivos para
+                        sorrir, carinho para compartilhar e amor
+                        para cultivar.
+                    </p>
+
+                    <p class="letter-final">
+                        Feliz Ano Novo, meu amor! ❤️
+                    </p>
+
+                    <div class="signature">
+                        Com todo meu carinho,
+                        <strong>Hugo.</strong>
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- NOSSA HISTÓRIA -->
+            <section class="history-section">
+
+                <div class="section-heading">
+                    <span class="small-label">ALGUMAS DATAS ESPECIAIS</span>
+                    <h2>Nossa pequena <i>história.</i></h2>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-date">16 DE DEZEMBRO</div>
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <span>♡ UM NOVO CAPÍTULO</span>
+                            <h3>Quando tudo ganhou um novo significado.</h3>
+                            <p>
+                                Um dia especial que marcou o começo
+                                de uma história que quero continuar
+                                escrevendo com você.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-date">17 DE DEZEMBRO</div>
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <span>♥ NOSSO PRIMEIRO BEIJO</span>
+                            <h3>O primeiro beijo de muitos.</h3>
+                            <p>
+                                Um momento que ficou guardado na
+                                memória e que quero lembrar para
+                                sempre. Um daqueles instantes em
+                                que o coração fala mais alto.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-date">31 DE DEZEMBRO</div>
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <span>✨ UM NOVO ANO</span>
+                            <h3>Nosso primeiro Ano Novo juntos.</h3>
+                            <p>
+                                Uma nova página começa. E eu espero
+                                que ela seja apenas a primeira de
+                                muitas que ainda vamos escrever.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- MENSAGEM FINAL -->
+            <section class="final-section">
+
+                <span class="small-label">E ANTES DE TERMINAR...</span>
+
+                <div class="final-heart">♥</div>
+
+                <h2>
+                    Que venham muitos
+                    <i>anos ao seu lado.</i>
+                </h2>
+
+                <p>
+                    Se eu pudesse escolher novamente,
+                    escolheria conhecer você mais uma vez.
+                </p>
+
+                <p class="final-highlight">
+                    Feliz 2027, minha Bel!
+                </p>
+
+                <button id="fireworkButton" class="main-button">
+                    Uma última surpresa ✨
+                </button>
+
+                <div class="final-signature">
+                    Feito com amor por Hugo.
+                    <span>H & B ♡</span>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
